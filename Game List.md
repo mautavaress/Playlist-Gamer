@@ -57,12 +57,15 @@
 |**Ben Hur: Blood of Braves**|PS2|[RACE DAY](https://www.youtube.com/watch?v=N6n0zFibibk&t=16086s)|`17/05/2026`|
 |**Big Mutha Truckers**|PS2|[Playlist Gamer 7](https://www.youtube.com/watch?v=nMMVq42XA1Q&t=390s)|`29/03/2026`|
 |**BioFury**|3DO|[A playlist dos homebrew](https://www.youtube.com/watch?v=dCptPGF1KmI&t=5196s)|`12/07/2026`|
+|**Blood Omen: Legacy of Kain**|PS1|A playlist ATERRORIZANTE|`28/11/2026`|
 |**Buffy the Vampire Slayer**|GBC|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=15190s)|`14/11/2026`|
 |**C-12: Final Resistance**|PS1|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=4831s)|`14/11/2026`|
 |**Call of Duty 2: Big Red One**|PS2|[Playlist Gamer - Vol. 5](https://www.youtube.com/watch?v=_fEa1tYUHwc&t=18400s)|`14/09/2025`|
 |**Calvin Tucker's Redneck: Farm Animals Racing Tournament**|DS|[RACE DAY](https://www.youtube.com/watch?v=N6n0zFibibk&t=4387s)|`17/05/2026`|
+|**Carrier**|DC|A playlist ATERRORIZANTE|`28/11/2026`|
 |**Cars Mater-National Championship**|PS2|[Playlist Gamer 10](https://www.youtube.com/watch?v=MKWCyCfNyVo&t=13201s)|`15/08/2026`|
 |**Castlevania: Belmont's Curse**|XSX|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=SYlgS0IeOnA&t=7169s)|`17/10/2026`|
+|**Castlevania: Bloodlines**|MD|A playlist ATERRORIZANTE|`28/11/2026`|
 |**Castlevania II: Belmont's Revenge**|GB|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=yjiZJi5_QGE&t=62s)|`09/11/2025`|
 |**Cel Damage**|GC|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=sWiEi0TFKNU&t=6683s)|`15/02/2026`|
 |**Choro Q HG 2**|PS2|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=5086s)|`05/04/2026`|
@@ -75,6 +78,7 @@
 |**Cosmic Race**|PS1|[Playlist Gamer 6](https://www.youtube.com/watch?v=7jIib_6N4O4&t=19518s)|`06/12/2025`|
 |**Crystal's Pony Tale**|MD|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=GeE9X9Mt80U&t=14941s)|`04/07/2026`|
 |**Dante's Inferno**|PSP|[Playlist Gamer - Especial Terror](https://www.twitch.tv/videos/2602863020)|`25/10/2025`|
+|**Dark Tales: From the Lost Soul**|PS1|A playlist ATERRORIZANTE|`29/11/2026`|
 |**Dark Ties**|XSX|[As 3 primeiras horas](https://www.youtube.com/watch?v=E1g8EUe3ps4&t=8134s)|`30/01/2026`|
 |**Daytona USA: Championship Circuit Edition**|SAT|[Playlist Gamer - Vol. 3](https://www.youtube.com/watch?v=prKi_Qt6Xh4&t=562s)|`23/08/2025`|
 |**Dead by DayLight** (2021)|GB|[A playlist dos homebrew](https://www.youtube.com/watch?v=nal82nEAce8&t=296s)|`17/07/2026`|
@@ -101,9 +105,10 @@
 |**FightBox**|GBA|[Playlist Gamer - Vol. 5](https://www.youtube.com/watch?v=_fEa1tYUHwc&t=2056s)|`14/09/2025`|
 |**FINAL FANTASY TACTICS Advanced Battle** (hack)|GBA|[Playlist Gamer 7](https://www.youtube.com/watch?v=nMMVq42XA1Q&t=18712s)|`29/03/2026`|
 |**FINAL FANTASY VII REBIRTH**|XSX|[As 3 primeiras horas](https://youtu.be/AdPr03AkVGY)|`06/05/2026`|
-|**Five Nights At Freddy's 3 Lite**|PSP|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=yjiZJi5_QGE&t=14574s)|`09/11/2025`|
+|**Five Nights at Freddy's 3 Lite**|PSP|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=yjiZJi5_QGE&t=14574s)|`09/11/2025`|
 |**Five Nights at Freddy's 4 Lite**|PSP|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=yjiZJi5_QGE&t=17730s)|`09/11/2025`|
 |**Five Nights at Freddy’s: NES**|NES|[A playlist dos homebrew](https://www.youtube.com/watch?v=dCptPGF1KmI&t=441s)|`12/07/2026`|
+|**Five Nights in BFBB** (hack)|GC|A playlist ATERRORIZANTE|`28/11/2026`|
 |**Ford Racing**|PS1|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=GeE9X9Mt80U&t=2896s)|`04/07/2026`|
 |**Formula Nippon**|PS1|[RACE DAY](https://www.youtube.com/watch?v=N6n0zFibibk&t=13584s)|`17/05/2026`|
 |**Garfield: Caught in the Act**|MD|[As 3 primeiras horas](https://youtu.be/15XylC6yVMY)|`15/04/2026`|
@@ -131,11 +136,13 @@
 |**Hooters Road Trip**|PS1|[RACE DAY](https://www.youtube.com/watch?v=9cNo7aZyMkg&t=8779s)|`10/05/2026`|
 |**Horror Adventure**|XONE|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=SYlgS0IeOnA&t=16356s)|`17/10/2026`|
 |**Horror Adventure: Zombie Edition**|XONE|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=SYlgS0IeOnA&t=21847s)|`17/10/2026`|
+|**Hysteria Project 2**|PSP|A playlist ATERRORIZANTE|`29/11/2026`|
 |**Incredible Crisis**|PS1|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=13607s)|`27/06/2026`|
 |**Iron Helix**|SCD|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=285s)|`14/11/2026`|
 |**Jak II**|PS2|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=PH_gn5KLAQc&t=3991s)|`07/11/2026`|
 |**Jeanne D'Arc**|PSP|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=yjiZJi5_QGE&t=10117s)|`09/11/2025`|
 |**Jet Pilot Rising**|SNES|[A playlist dos homebrew](https://www.youtube.com/watch?v=hhsbqLgUiys&t=6320s)|`16/07/2026`|
+|**Juggernaut**|PS1|A playlist ATERRORIZANTE|`29/11/2026`|
 |**Just Cause**|PS2|[Playlist Gamer - Vol. 1](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=7125s)|`05/07/2025`|
 |**Kaette-kitta Cyborg Kuro-chan**|PS1|[Playlist Gamer 6](https://www.youtube.com/watch?v=7jIib_6N4O4&t=21800s)|`06/12/2025`|
 |**Kaizou Choujin Shubibinman Zero**|SFC|[Playlist Gamer 6](https://www.youtube.com/watch?v=MJ5uH4ncX18&t=2155s)|`07/12/2025`|
@@ -157,6 +164,7 @@
 |**Lester the Unlikely**|SNES|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=15378s)|`05/04/2026`|
 |**Linkle Liver Story**|SAT|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=19977s)|`06/09/2025`|
 |**LocoRoco**|PSP|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=2126s)|`06/09/2025`|
+|**Mad Panic Coaster**|PS1|A playlist ATERRORIZANTE|`29/11/2026`|
 |**Madagascar Kartz**|DS|[RACE DAY](https://www.twitch.tv/videos/2770218016)|`09/05/2026`|
 |**Mai Nurse**|SNES|[A playlist dos homebrew](https://www.youtube.com/watch?v=hhsbqLgUiys&t=4610s)|`16/07/2026`|
 |**Mamono Hunter Yōko: Dai 7 no Keishō**|MD|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=bOzTATBZNuE&t=10290s)|`28/06/2026`|
@@ -189,6 +197,7 @@
 |**No One Can Stop Mr. Domino!**|PS1|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=6698s)|`22/08/2026`|
 |**Nosferatu**|SNES|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=knLu-8HYqJM&t=2767s)|`25/10/2025`|
 |**Onimusha: Way of The Sword**|XSX|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=SYlgS0IeOnA&t=270s&pp=0gcJCWMAwfN6Pr3D)|`17/10/2026`|
+|**OverBlood**|PS1|A playlist ATERRORIZANTE|`28/11/2026`|
 |**Parasite Eve**|PS1|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=12575s)|`14/11/2026`|
 |**Pass the Pigs: Let the Good Swines Roll!**|DS|[Playlist Gamer 8](https://www.youtube.com/watch?v=SIMGjPbG4DI&t=4965s&pp=0gcJCWMAwfN6Pr3D)|`03/05/2026`|
 |**Pen Pen**|DC|[Playlist Gamer 10](https://www.youtube.com/watch?v=KbVNzCG3nUY&t=264s)|`16/08/2026`|
@@ -206,6 +215,7 @@
 |**Prince of Persia: the Sands of Time**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=12934s)|`16/02/2026`|
 |**Prince of Persia: the Sands of Time**|PS2|[Playlist Gamer 8](https://www.youtube.com/watch?v=SIMGjPbG4DI)|`02/05/2026`|
 |**Pringles: The Game**|MD|[A playlist dos homebrew](https://www.youtube.com/watch?v=hhsbqLgUiys&t=238s)|`16/07/2026`|
+|**Project Overkill**|PS1|A playlist ATERRORIZANTE|`29/11/2026`|
 |**Punky Skunk**|PS1|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=5437s)|`27/06/2026`|
 |**Rent A Hero No.1**|DC|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=bOzTATBZNuE&t=12116s)|`28/06/2026`|
 |**Resident Evil 1.5 - Magic Zombie Door Fixed** (hack)|PS1|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=knLu-8HYqJM&t=368s)|`25/10/2025`|
@@ -296,6 +306,7 @@
 |**Zippy The Porcupine**|A2600|[35 anos de Sonic](https://www.youtube.com/watch?v=NigNLy98R8o&t=9286s)|`14/06/2026`|
 |**Zombie Hunters 2**|PS2|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=PH_gn5KLAQc&t=352)|`07/11/2026`|
 |**Zombie Nation**|NES|[Mau-tubro/Mau-vembro 2026](https://youtu.be/NsXuRRuxZio)|`10/10/2026`|
+|**Zombie Racers**|PSP|A playlist ATERRORIZANTE|`29/11/2026`|
 
 
 # Jogos que não foram aprovados após serem pedidos
