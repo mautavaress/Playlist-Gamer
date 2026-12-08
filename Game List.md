@@ -60,7 +60,7 @@
 |**BioFury**|3DO|[A playlist dos homebrew](https://www.youtube.com/watch?v=dCptPGF1KmI&t=5196s)|`12/07/2026`|
 |**Blood Omen: Legacy of Kain**|PS1|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=cO_5Y_NxkPU&t=4613s)|`28/11/2026`|
 |**Buffy the Vampire Slayer**|GBC|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=15190s)|`14/11/2026`|
-|**Bump 'n' Jump**|A2600|Playlist Gamer 11|`06/12/2026`|
+|**Bump 'n' Jump**|A2600|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=14502s)|`06/12/2026`|
 |**C-12: Final Resistance**|PS1|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=4831s)|`14/11/2026`|
 |**Call of Duty 2: Big Red One**|PS2|[Playlist Gamer - Vol. 5](https://www.youtube.com/watch?v=_fEa1tYUHwc&t=18400s)|`14/09/2025`|
 |**Calvin Tucker's Redneck: Farm Animals Racing Tournament**|DS|[RACE DAY](https://www.youtube.com/watch?v=N6n0zFibibk&t=4387s)|`17/05/2026`|
@@ -88,7 +88,7 @@
 |**Delisoba Deluxe**|SAT|[RACE DAY](https://www.youtube.com/watch?v=N6n0zFibibk&t=12557s)|`17/05/2026`|
 |**Demon's Crest**|SNES|[Playlist Gamer 7](https://www.youtube.com/watch?v=wAL2tLXWkXc&t=9219s)|`02/04/2026`|
 |**Desert Demolition Starring Road Runner and Wile E. Coyote**|MD|[Playlist Gamer 10](https://www.youtube.com/watch?v=MKWCyCfNyVo&t=286s)|`15/08/2026`|
-|**Devil's Crush**|TG16|Playlist Gamer 11|`06/12/2026`|
+|**Devil's Crush**|TG16|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=5205s)|`06/12/2026`|
 |**Dinomaster Party**|PS1|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=bOzTATBZNuE&t=7072s)|`28/06/2026`|
 |**DiRT 2**|DS|[Playlist Gamer - Vol. 1](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=2030s)|`05/07/2025`|
 |**Disaster Report**|PS2|[As 3 primeiras horas](https://youtu.be/bU0sKjnN1VA)|`06/12/2025`|
@@ -172,12 +172,12 @@
 |**Mai Nurse**|SNES|[A playlist dos homebrew](https://www.youtube.com/watch?v=hhsbqLgUiys&t=4610s)|`16/07/2026`|
 |**Mamono Hunter Yōko: Dai 7 no Keishō**|MD|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=bOzTATBZNuE&t=10290s)|`28/06/2026`|
 |**Martian Gothic: Unification**|PS1|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=15340s)|`06/09/2025`|
-|**Marvel Land**|MD|Playlist Gamer 11|`06/12/2026`|
+|**Marvel Land**|MD|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=16054s)|`06/12/2026`|
 |**Max Payne Advance**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=18247s)|`16/02/2026`|
 |**MDK2: Armageddon**|PS2|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=12202s)|`22/08/2026`|
 |**Mega Man X4**|PS1|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=8753s)|`06/09/2025`|
 |**Mega Man & Bass**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=SXz1GrZ8FRQ&t=8231s)|`18/02/2026`|
-|**Mega Man World 5 DX** (hack)|GB|Playlist Gamer 11|`06/12/2026`|
+|**Mega Man World 5 DX** (hack)|GB|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=353s)|`06/12/2026`|
 |**Melfand Stories**|SFC|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=11943s)|`27/06/2026`|
 |**Metal Blast 2277**|MD|[A playlist dos homebrew](https://www.youtube.com/watch?v=nal82nEAce8&t=13540s)|`17/07/2026`|
 |**Metalgun Slinger**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=sWiEi0TFKNU&t=17345s)|`15/02/2026`|
@@ -191,7 +191,7 @@
 |**Monsters, Inc. Scream Arena**|GC|[Playlist Gamer 10](https://www.youtube.com/watch?v=KbVNzCG3nUY&t=6653s)|`16/08/2026`|
 |**Motor Toon Grand Prix: USA Edition**|PS1|[RACE DAY](https://www.youtube.com/watch?v=N6n0zFibibk&t=8412s)|`17/05/2026`|
 |**Mr Bean**|PS2|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=12067s)|`01/05/2026`|
-|**Mr. Gimmick**|NES|Playlist Gamer 11|`06/12/2026`|
+|**Mr. Gimmick**|NES|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=3693s&pp=0gcJCWMAwfN6Pr3D)|`06/12/2026`|
 |**Mucha Lucha!: Mascaritas of the Lost Code**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=SXz1GrZ8FRQ&t=296s)|`18/02/2026`|
 |**My Little Pony: Pinkie Pie's Party**|DS|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=19665s)|`01/05/2026`|
 |**Naruto: Ninja Council**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=sWiEi0TFKNU&t=350s)|`15/02/2026`|
@@ -247,7 +247,7 @@
 |**Slender PSP**|PSP|[A playlist dos homebrew](https://www.youtube.com/watch?v=nal82nEAce8&t=7461s)|`17/07/2026`|
 |**Sly Cooper and the Thievius Raccoonus**|PS2|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=3007s)|`27/06/2026`|
 |**Smashing Drive** (2000)|GC|[Playlist Gamer 10](https://www.youtube.com/watch?v=MKWCyCfNyVo&t=3988s)|`15/08/2026`|
-|**Smashing Drive** (2004)|GBA|Playlist Gamer 11|`06/12/2026`|
+|**Smashing Drive** (2004)|GBA|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=6811s&pp=0gcJCWMAwfN6Pr3D)|`06/12/2026`|
 |**Sonic 3D Blast**|MD|[35 anos de Sonic](https://www.youtube.com/watch?v=crW1gq5cGYY&t=8159s)|`21/06/2026`|
 |**Sonic Advance**|GBA|[35 anos de Sonic](https://www.youtube.com/watch?v=NigNLy98R8o&t=3094s)|`14/06/2026`|
 |**Sonic Colors**|DS|[35 anos de Sonic](https://www.youtube.com/watch?v=crW1gq5cGYY&t=1860s)|`21/06/2026`|
@@ -260,7 +260,7 @@
 |**Sonic The Hedgehog: Genesis**|GBA|[35 anos de Sonic](https://www.youtube.com/watch?v=crW1gq5cGYY&t=5463s)|`21/06/2026`|
 |**Sonic The Hedgehog: Pocket Adventure**|NGPC|[35 anos de Sonic](https://www.youtube.com/watch?v=crW1gq5cGYY&t=9998s)|`21/06/2026`|
 |**Sonic The Hedgehog: Spinball**|GG|[35 anos de Sonic](https://www.youtube.com/watch?v=NigNLy98R8o&t=15822s)|`14/06/2026`|
-|**Sonic the Hedgehog: Triple Trouble**|GG|Playlist Gamer 11|`06/12/2026`|
+|**Sonic the Hedgehog: Triple Trouble**|GG|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=12916s)|`06/12/2026`|
 |**Spider-man 2: The Sinister Six**|GBC|[Playlist Gamer - Vol. 3](https://www.youtube.com/watch?v=prKi_Qt6Xh4&t=5565s)|`23/08/2025`|
 |**Splatterhouse 3**|MD|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=knLu-8HYqJM&t=5718s)|`25/10/2025`|
 |**Star Wars Jedi Knight II: Jedi Outcast**|GC|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=SXz1GrZ8FRQ&t=11152s)|`18/02/2026`|
@@ -269,7 +269,7 @@
 |**Super Mario & Sonik 2** (hack)|FC|[35 anos de Sonic](https://www.youtube.com/watch?v=NigNLy98R8o&t=18858s)|`14/06/2026`|
 |**Super Metroid**|SNES|[Playlist Gamer - Vol. 3](https://www.youtube.com/watch?v=prKi_Qt6Xh4&t=7517s)|`23/08/2025`|
 |**Supreme Warrior**|SCD32X|[Playlist Gamer 7](https://www.youtube.com/watch?v=nMMVq42XA1Q&t=4260s)|`29/03/2026`|
-|**Suzuki Bakuhatsu**|PS1|Playlist Gamer 11|`06/12/2026`|
+|**Suzuki Bakuhatsu**|PS1|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=9227s)|`06/12/2026`|
 |**Sword of Vermilion**|MD|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=16966s)|`22/08/2026`|
 |**T.R.A.G.: Mission of Mercy**|PS1|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=7143s)|`01/05/2026`|
 |**T'ai Fu: Wrath of the Tiger**|PS1|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=9971s)|`22/08/2026`|
