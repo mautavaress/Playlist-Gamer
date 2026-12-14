@@ -45,4 +45,4 @@ Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar 
 - [Alek](https://twitch.tv/alekstation97)
 
 > [!NOTE]
-> Obrigado também a [Rubão](https://twitch.tv/rubaod_xplay) pelas "raid" em uma das lives!
+> Obrigado também a [Rubão](https://twitch.tv/rubaod_xplay) pela "raid" em uma das lives!
