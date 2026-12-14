@@ -238,7 +238,7 @@
 |**Rogue Trip: Vacation 2012**|PS1|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=16003s)|`27/06/2026`|
 |**Romancing SaGa** (2005)|PS2|[Playlist Gamer 8](https://www.youtube.com/watch?v=SIMGjPbG4DI&t=21258s)|`03/05/2026`|
 |**Rumble Racing**|PS2|[RACE DAY](https://www.youtube.com/watch?v=N6n0zFibibk&t=132s)|`17/05/2026`|
-|**Run Like Hell**|PS2|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=PH_gn5KLAQc&t=15126s)|`08/11/2026`|
+|**Run Like Hell: Hunt or Be Hunted**|PS2|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=PH_gn5KLAQc&t=15126s)|`08/11/2026`|
 |**Sega Rally Revo**|PSP|[RACE DAY](https://www.youtube.com/watch?v=frLhT1VlORc&t=457s)|`09/05/2026`|
 |**Shadow The Hedgehog**|PS2|[35 anos de Sonic](https://www.youtube.com/watch?v=NigNLy98R8o&t=484s)|`14/06/2026`|
 |**Shining Force III**|SAT|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=16386s)|`01/05/2026`|
