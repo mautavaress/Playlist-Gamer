@@ -1,7 +1,9 @@
 # Jogos que já foram jogados
 
 > [!NOTE]
-> Os jogos listados a seguir estão por ordem alfabética de título do jogo. Se o jogo que você quer pedir já estiver nesta lista, não peça, a não ser que você queira pedir outra versão desse jogo (outra plataforma ou rom hack).
+> **OBSERVAÇÕES IMPORTANTES:**
+> 1. Os jogos listados a seguir estão por ordem alfabética de título do jogo. Se o jogo que você quer pedir já estiver nesta lista, não peça, a não ser que você queira pedir outra versão desse jogo (outra plataforma ou rom hack).
+> 2. No caso de jogos, cujos títulos variam conforme a região, o título listado segue a versão que foi jogada.
 
 <details>
 
@@ -70,6 +72,7 @@
 |**Castlevania: Bloodlines**|MD|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=cO_5Y_NxkPU&t=17202s)|`28/11/2026`|
 |**Castlevania II: Belmont's Revenge**|GB|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=yjiZJi5_QGE&t=62s)|`09/11/2025`|
 |**Cel Damage**|GC|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=sWiEi0TFKNU&t=6683s)|`15/02/2026`|
+|**Chandragupta: Warrior Prince**|PS2|Playlist Gamer 11|`13/12/2026`|
 |**Choro Q HG 2**|PS2|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=5086s)|`05/04/2026`|
 |**Colin McRae Rally 2.0**|PS1|[RACE DAY](https://www.youtube.com/watch?v=9cNo7aZyMkg&t=5865s)|`10/05/2026`|
 |**Combo Fishing**|GB|[A playlist dos homebrew](https://www.youtube.com/watch?v=dCptPGF1KmI&t=2795s)|`12/07/2026`|
@@ -139,6 +142,7 @@
 |**Hooters Road Trip**|PS1|[RACE DAY](https://www.youtube.com/watch?v=9cNo7aZyMkg&t=8779s)|`10/05/2026`|
 |**Horror Adventure**|XONE|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=SYlgS0IeOnA&t=16356s)|`17/10/2026`|
 |**Horror Adventure: Zombie Edition**|XONE|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=SYlgS0IeOnA&t=21847s)|`17/10/2026`|
+|**Hugo**|PS1|Playlist Gamer 11|`13/12/2026`|
 |**Hysteria Project 2**|PSP|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=rFAYRt3HAYQ&t=10396s)|`29/11/2026`|
 |**Incredible Crisis**|PS1|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=13607s)|`27/06/2026`|
 |**Iron Helix**|SCD|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=285s)|`14/11/2026`|
@@ -175,6 +179,7 @@
 |**Marvel Land**|MD|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=16054s)|`06/12/2026`|
 |**Max Payne Advance**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=18247s)|`16/02/2026`|
 |**MDK2: Armageddon**|PS2|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=12202s)|`22/08/2026`|
+|**Mega Man X3: Saber Project v5.0** (hack)|SNES|Amigo Secreto do Zyke|`12/12/2026`|
 |**Mega Man X4**|PS1|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=8753s)|`06/09/2025`|
 |**Mega Man & Bass**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=SXz1GrZ8FRQ&t=8231s)|`18/02/2026`|
 |**Mega Man World 5 DX** (hack)|GB|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=353s)|`06/12/2026`|
@@ -216,6 +221,7 @@
 |**Pokémon Conquest**|DS|[Playlist Gamer 6](https://www.youtube.com/watch?v=7jIib_6N4O4&t=139s)|`06/12/2025`|
 |**Pokémon Emerald Seaglass** (hack)|GBA|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=17936s)|`06/09/2025`|
 |**Pokémon TCG Neo** (hack)|GBC|[Playlist Gamer 6](https://www.youtube.com/watch?v=7jIib_6N4O4&t=16332s&pp=0gcJCWMAwfN6Pr3D)|`06/12/2025`|
+|**Pokémon Trading Card Game**|GBC|Playlist Gamer 11|`13/12/2026`|
 |**Power Rangers: Time Force**|GBC|[Playlist Gamer - Vol. 2](https://www.youtube.com/watch?v=ac019-OWR_M&t=12146s)|`16/08/2025`|
 |**PRAGMATA**|XSX|[As 3 primeiras horas](https://youtu.be/p9Soh8J0ExE)|`12/02/2026`|
 |**Prince of Persia: the Sands of Time**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=12934s)|`16/02/2026`|
@@ -274,6 +280,7 @@
 |**T.R.A.G.: Mission of Mercy**|PS1|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=7143s)|`01/05/2026`|
 |**T'ai Fu: Wrath of the Tiger**|PS1|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=9971s)|`22/08/2026`|
 |**Tails' Skypatrol**|GG|[35 anos de Sonic](https://www.youtube.com/watch?v=crW1gq5cGYY&t=233s)|`21/06/2026`|
+|**The Beatles: Adventure in Pepperland** (hack)|NES|Playlist Gamer 11|`13/12/2026`|
 |**The Final Station**|XONE|[Mau-tubro/Mau-vembro 2026](https://youtu.be/CDEzNDt-t2s)|`03/10/2026`|
 |**The Land Before Time: Great Valley Racing Adventure**|PS1|[RACE DAY](https://www.youtube.com/watch?v=frLhT1VlORc&t=10663s)|`09/05/2026`|
 |**The Legend of Zelda: Twilight Princess** (via Dusklight)|XSX|[As 3 primeiras horas](https://youtu.be/DZGCtJvTSbE)|`15/05/2026`|
@@ -292,10 +299,12 @@
 |**Tormented Souls II**|XSX|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=SYlgS0IeOnA&t=11016s)|`17/10/2026`|
 |**Toy Story Racer**|GBC|[RACE DAY](https://www.youtube.com/watch?v=9cNo7aZyMkg&t=229s&pp=0gcJCWMAwfN6Pr3D)|`10/05/2026`|
 |**True Fear: Forsaken Souls Part 1**|XONE|[As 3 primeiras horas](https://youtu.be/5SZUWJYVD-s)|`21/08/2026`|
+|**True Pinball**|PS1|Playlist Gamer 11|`13/12/2026`|
 |**Turok: Evolution**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=5552s)|`16/02/2026`|
 |**Twisted Metal III**|PS1|[Playlist Gamer - Vol. 2](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=20004s)|`16/08/2025`|
 |**Umihara Kawase**|SFC|[Playlist Gamer - Vol. 1](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=9960s)|`05/07/2025`|
 |**Urban Yeti!**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=SXz1GrZ8FRQ&t=5086s)|`18/02/2026`|
+|**V-Rally 3**|GBA|Playlist Gamer 11|`13/12/2026`|
 |**Valkyria Chronicles II**|PSP|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=7805s)|`27/06/2026`|
 |**VALKYRIE PROFILE 2: SILMERIA**|PS2|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=30s)|`27/06/2026`|
 |**Varooom 3D**|GBA|[A playlist dos homebrew](https://www.youtube.com/watch?v=hhsbqLgUiys&t=3009s)|`16/07/2026`|
@@ -304,6 +313,7 @@
 |**Wangan Midnight** (2001)|PS2|[As 3 primeiras horas](https://youtu.be/PKJlhI3KgSk)|`31/12/2025`|
 |**WarioWare, Inc.: Mega Microgame$**|GBA|[Playlist Gamer - Vol. 5](https://www.youtube.com/watch?v=_fEa1tYUHwc&t=6731s)|`14/09/2025`|
 |**WarioWare, Inc.: Mega Party Game$!**|GC|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=8859s)|`16/02/2026`|
+|**Wetrix**|N64|Playlist Gamer 11|`13/12/2026`|
 |**Woody Woodpecker**|GBC|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=2838s)|`05/04/2026`|
 |**Woody Woodpecker Racing**|PS1|[Playlist Gamer - Vol. 3](https://www.youtube.com/watch?v=prKi_Qt6Xh4&t=13335s)|`23/08/2025`|
 |**Wu-Tang: Shaolin Style**|PS1|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=15378s)|`05/04/2026`|
