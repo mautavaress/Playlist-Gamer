@@ -1,0 +1,48 @@
+<img width="960" height="443" alt="image" src="https://github.com/user-attachments/assets/c81498bc-dc74-4f8f-ae2f-aefc1556d9c5" />
+
+# Playlist Gamer 11
+
+Bem-vindos à 17ª edição da Playlist Gamer, também conhecido como "Playlist Gamer 11", por ser a 11ª edição com jogos variados, sem tema definido. Como sempre, eu jogo os jogos que vocês me pediram ou recomendaram. A edição aconteceu nos dias 6 e 13 de dezembro de 2026 e contou com 15 jogos, mais um que coloquei como "menção honrosa".
+
+Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar em live especial, me siga na ["Twitch"](https://twitch.tv/mautavaress)!
+
+> Quer ver seus jogos em meus vídeos? Peça pelo [Discord](https://discord.com/channels/1366981833358704771/1445785518192332873), pela [Twitch](https://twitch.tv/mautavaress) ou pelo [LivePix](https://livepix.gg/mautavaress). Confira as regras no [GitHub](https://github.com/mautavaress/Playlist-Gamer/blob/main/README.md).
+
+## Jogos apresentados
+
+| Ordem | Hora e data          | Plataforma/Jogo com link pro VOD                                                                                  | Review                                                                                                                                                   |
+| ----- | ----- | ----- | ----- |
+| 1     | `06/12/2026 15:12`   |GB - **Mega Man World 5 DX** (hack)|Em breve!|
+| 2     | `06/12/2026 16:07`   |NES - **Mr. Gimmick**|Em breve!|
+| 3     | `06/12/2026 16:32`   |TG16 - **Devil's Crush**|Em breve!|
+| 4     | `06/12/2026 16:58`   |GBA - **Smashing Drive**|Em breve!|
+| 5     | `06/12/2026 17:38`   |PS1 - **Suzuki Bakuhatsu**|Em breve!|
+| 6     | `06/12/2026 18:58`   |GG - **Sonic the Hedgehog: Triple Trouble**|Em breve!|
+| 7     | `06/12/2026 19:24`   |A2600 - **Bump 'n' Jump**|Em breve!|
+| 8     | `06/12/2026 19:48`   |MD - **Marvel Land**|Em breve!|
+| 9     | `12/12/2026 10:06`   |*Menção honrosa*<br>SNES - **Mega Man X3: Saber Project v5.0** (hack) (Zero)|Em breve!|
+| 10    | `13/12/2026 15:03`   |PS1 - **Hugo**|Em breve!|
+| 11    | `13/12/2026 15:43`   |GBA - **V-Rally 3**|Em breve!|
+| 12    | `13/12/2026 16:31`   |NES - **The Beatles: Adventure in Pepperland** (hack)|Em breve!|
+| 13    | `13/12/2026 17:04`   |GBC - **Pokémon Trading Card Game**|Em breve!|
+| 14    | `13/12/2026 17:56`   |PS2 - **Chandragupta: Warrior Prince**|Em breve!|
+| 15    | `13/12/2026 19:10`   |N64 - **Wetrix**|Em breve!|
+| 16    | `13/12/2026 20:09`   |PS1 - **True Pinball**|Em breve!|
+
+> [!NOTE]
+> O jogo de número 9 foi parte de um evento colaborativo da equipe Save Points, chamado "Amigo Secreto", organizado por [Zyke](https://twitch.tv/gzyke). Nesse evento, os streamers mandaram um jogo de "amigo secreto" para jogarem entre si. Por isso, este jogo teve live dedicada!
+<!--
+## Tier List
+
+[![A-playlist-dos-homebrew-tier-list.png](https://i.postimg.cc/fbpfL7Bg/A-playlist-dos-homebrew-tier-list.png)](https://postimg.cc/p9QFcjND)
+-->
+## Agradecimentos especiais aos pedintes
+
+- [Ito](https://www.youtube.com/@ito_masters)
+- Mats ([Twitch](https://twitch.tv/matsmz) / [YouTube](https://www.youtube.com/@matsmz))
+- [Fisher](https://twitch.tv/fisher_santiago)
+- Sxmmy
+- [Alek](https://twitch.tv/alekstation97)
+
+> [!NOTE]
+> Obrigado também a [Rubão](https://twitch.tv/rubaod_xplay) pelas "raid" em uma das lives!
