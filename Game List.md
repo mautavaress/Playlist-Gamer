@@ -179,7 +179,7 @@
 |**Marvel Land**|MD|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=16054s)|`06/12/2026`|
 |**Max Payne Advance**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=18247s)|`16/02/2026`|
 |**MDK2: Armageddon**|PS2|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=12202s)|`22/08/2026`|
-|**Mega Man X3: Saber Project v5.0** (hack)|SNES|Amigo Secreto do Zyke|`12/12/2026`|
+|**Mega Man X3: Saber Project v5.0** (hack)|SNES|[Amigo Secreto do Zyke](https://youtu.be/nvpaAZ7uyv8)|`12/12/2026`|
 |**Mega Man X4**|PS1|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=8753s)|`06/09/2025`|
 |**Mega Man & Bass**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=SXz1GrZ8FRQ&t=8231s)|`18/02/2026`|
 |**Mega Man World 5 DX** (hack)|GB|[Playlist Gamer 11](https://www.youtube.com/watch?v=gEJA3OF80Ho&t=353s)|`06/12/2026`|

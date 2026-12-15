@@ -20,7 +20,7 @@ Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar 
 | 6     | `06/12/2026 18:58`   |GG - **Sonic the Hedgehog: Triple Trouble**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671281/)|
 | 7     | `06/12/2026 19:24`   |A2600 - **Bump 'n' Jump**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671205/)|
 | 8     | `06/12/2026 19:48`   |MD - **Marvel Land**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671223/)|
-| 9     | `12/12/2026 10:06`   |*Menção honrosa*<br>SNES - **Mega Man X3: Saber Project v5.0** (hack) (Zero)|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5703238/)|
+| 9     | `12/12/2026 10:06`   |*Menção honrosa*<br>[SNES - **Mega Man X3: Saber Project v5.0** (hack) (Zero)](https://youtu.be/nvpaAZ7uyv8)|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5703238/)|
 | 10    | `13/12/2026 15:03`   |PS1 - **Hugo**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698768/)|
 | 11    | `13/12/2026 15:43`   |GBA - **V-Rally 3**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698809/)|
 | 12    | `13/12/2026 16:31`   |NES - **The Beatles: Adventure in Pepperland** (hack)|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698735/)|
@@ -30,7 +30,7 @@ Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar 
 | 16    | `13/12/2026 20:09`   |PS1 - **True Pinball**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698792/)|
 
 > [!NOTE]
-> O jogo de número 9 foi parte de um evento colaborativo da equipe Save Points, chamado "Amigo Secreto", organizado por [Zyke](https://twitch.tv/gzyke). Nesse evento, os streamers mandaram um jogo de "amigo secreto" para jogarem entre si. Por isso, este jogo teve live dedicada!
+> O jogo de número 9 foi parte de um evento colaborativo da equipe [Save Points](https://www.twitch.tv/team/savepoints), chamado "Amigo Secreto", organizado por [Zyke](https://twitch.tv/gzyke). Nesse evento, os streamers mandaram um jogo de "amigo secreto" para jogarem entre si. Por isso, este jogo teve live dedicada!
 <!--
 ## Tier List
 
