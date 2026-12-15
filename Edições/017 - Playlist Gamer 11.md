@@ -10,24 +10,24 @@ Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar 
 
 ## Jogos apresentados
 
-| Ordem | Hora e data          | Plataforma/Jogo com link pro VOD                                                                                  | Review                                                                                                                                                   |
+| Ordem | Hora e data          | Plataforma/Jogo com link pro VOD| Review|
 | ----- | ----- | ----- | ----- |
-| 1     | `06/12/2026 15:12`   |GB - **Mega Man World 5 DX** (hack)|Em breve!|
-| 2     | `06/12/2026 16:07`   |NES - **Mr. Gimmick**|Em breve!|
-| 3     | `06/12/2026 16:32`   |TG16 - **Devil's Crush**|Em breve!|
-| 4     | `06/12/2026 16:58`   |GBA - **Smashing Drive**|Em breve!|
-| 5     | `06/12/2026 17:38`   |PS1 - **Suzuki Bakuhatsu**|Em breve!|
-| 6     | `06/12/2026 18:58`   |GG - **Sonic the Hedgehog: Triple Trouble**|Em breve!|
-| 7     | `06/12/2026 19:24`   |A2600 - **Bump 'n' Jump**|Em breve!|
-| 8     | `06/12/2026 19:48`   |MD - **Marvel Land**|Em breve!|
-| 9     | `12/12/2026 10:06`   |*Menção honrosa*<br>SNES - **Mega Man X3: Saber Project v5.0** (hack) (Zero)|Em breve!|
-| 10    | `13/12/2026 15:03`   |PS1 - **Hugo**|Em breve!|
-| 11    | `13/12/2026 15:43`   |GBA - **V-Rally 3**|Em breve!|
-| 12    | `13/12/2026 16:31`   |NES - **The Beatles: Adventure in Pepperland** (hack)|Em breve!|
-| 13    | `13/12/2026 17:04`   |GBC - **Pokémon Trading Card Game**|Em breve!|
-| 14    | `13/12/2026 17:56`   |PS2 - **Chandragupta: Warrior Prince**|Em breve!|
-| 15    | `13/12/2026 19:10`   |N64 - **Wetrix**|Em breve!|
-| 16    | `13/12/2026 20:09`   |PS1 - **True Pinball**|Em breve!|
+| 1     | `06/12/2026 15:12`   |GB - **Mega Man World 5 DX** (hack)|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671245/)|
+| 2     | `06/12/2026 16:07`   |NES - **Mr. Gimmick**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671261/)|
+| 3     | `06/12/2026 16:32`   |TG16 - **Devil's Crush**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671216/)|
+| 4     | `06/12/2026 16:58`   |GBA - **Smashing Drive**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671269/)|
+| 5     | `06/12/2026 17:38`   |PS1 - **Suzuki Bakuhatsu**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671295/)|
+| 6     | `06/12/2026 18:58`   |GG - **Sonic the Hedgehog: Triple Trouble**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671281/)|
+| 7     | `06/12/2026 19:24`   |A2600 - **Bump 'n' Jump**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671205/)|
+| 8     | `06/12/2026 19:48`   |MD - **Marvel Land**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5671223/)|
+| 9     | `12/12/2026 10:06`   |*Menção honrosa*<br>SNES - **Mega Man X3: Saber Project v5.0** (hack) (Zero)|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5703238/)|
+| 10    | `13/12/2026 15:03`   |PS1 - **Hugo**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698768/)|
+| 11    | `13/12/2026 15:43`   |GBA - **V-Rally 3**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698809/)|
+| 12    | `13/12/2026 16:31`   |NES - **The Beatles: Adventure in Pepperland** (hack)|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698735/)|
+| 13    | `13/12/2026 17:04`   |GBC - **Pokémon Trading Card Game**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698779/)|
+| 14    | `13/12/2026 17:56`   |PS2 - **Chandragupta: Warrior Prince**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698754/)|
+| 15    | `13/12/2026 19:10`   |N64 - **Wetrix**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698819/)|
+| 16    | `13/12/2026 20:09`   |PS1 - **True Pinball**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5698792/)|
 
 > [!NOTE]
 > O jogo de número 9 foi parte de um evento colaborativo da equipe Save Points, chamado "Amigo Secreto", organizado por [Zyke](https://twitch.tv/gzyke). Nesse evento, os streamers mandaram um jogo de "amigo secreto" para jogarem entre si. Por isso, este jogo teve live dedicada!
