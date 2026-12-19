@@ -31,11 +31,11 @@ Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar 
 
 > [!NOTE]
 > O jogo de número 9 foi parte de um evento colaborativo da equipe [Save Points](https://www.twitch.tv/team/savepoints), chamado "Amigo Secreto", organizado por [Zyke](https://twitch.tv/gzyke). Nesse evento, os streamers mandaram um jogo de "amigo secreto" para jogarem entre si. Por isso, este jogo teve live dedicada!
-<!--
+
 ## Tier List
 
 [![PG017TL.png](https://i.postimg.cc/ZqqXNKhK/PG017TL.png)](https://postimg.cc/qN9mVrR9)
--->
+
 ## Agradecimentos especiais aos pedintes
 
 - [Ito](https://www.youtube.com/@ito_masters)
