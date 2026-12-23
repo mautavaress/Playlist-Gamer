@@ -16,7 +16,7 @@ Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar 
 | 1     | `19/12/2026 15:06`   |GBA - **The Barbie Diaries: High School Mystery**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5723990/)|
 | 2     | `19/12/2026 16:07`   |PS1 - **Xena: Warrior Princess**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5724014/)|
 | 3     | `19/12/2026 17:14`   |GBA - **That's So Raven**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5723999/)|
-| 4     | `19/12/2026 20:39`   |GBC - **Shrek: Fairy Tale Freakdown**|Em breve|
+| 4     | `19/12/2026 20:39`   |GBC - **Shrek: Fairy Tale Freakdown**|[Clique aqui](https://github.com/mautavaress/Reviews-de-jogos/blob/main/Reviews/Shrek%20-%20Fairy%20Tale%20Freakdown.md)|
 | 5     | `19/12/2026 21:06`   |GBA - **The Wild**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5724921/)|
 | 6     | `19/12/2026 21:57`   |GBA - **The Suite Life of Zack & Cody: Tipton Caper**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5724917/)|
 | 7     | `19/12/2026 23:00`   |3DS - **Garfield Kart**|[Clique aqui](https://backloggd.com/u/MauTavaresS/review/5724901/)|
