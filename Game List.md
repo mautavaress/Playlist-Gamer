@@ -100,7 +100,7 @@
 |**Disney's Lilo & Stitch**|GBA|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=3818s)|`01/05/2026`|
 |**Dr. MiniGames**|PSP|[Playlist Gamer 6](https://www.youtube.com/watch?v=7jIib_6N4O4&t=3348s&pp=0gcJCWMAwfN6Pr3D)|`06/12/2025`|
 |**Dragon Ball Z: Attack of the Saiyans**|DS|[Playlist Gamer - Vol. 1](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=11325s)|`05/07/2025`|
-|**Dragon Ball Z: Budokai Tenkaichi 3** (via Tenkaichi3Decomp)|XSX|Jogos Animados do Mats|`20/12/2026`|
+|**Dragon Ball Z: Budokai Tenkaichi 3** (via Tenkaichi3Decomp)|XSX|[Jogos Animados do Mats](https://www.youtube.com/watch?v=ddghO4h-kFA&t=13478s&pp=0gcJCWYAwfN6Pr3D)|`20/12/2026`|
 |**Dragon Ball Z: Supersonic Warriors**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=sWiEi0TFKNU&t=3504s)|`15/02/2026`|
 |**DT Racer**|PS2|[RACE DAY](https://www.youtube.com/watch?v=frLhT1VlORc&t=14297s)|`09/05/2026`|
 |**Egg**|PS1|[Playlist Gamer 6](https://www.youtube.com/watch?v=7jIib_6N4O4&t=13222s)|`06/12/2025`|
@@ -123,7 +123,7 @@
 |**Garfield: Caught in the Act**|MD|[As 3 primeiras horas](https://youtu.be/15XylC6yVMY)|`15/04/2026`|
 |**Garfield: Caught in the Act - The Lost Levels**|MD|[Playlist Gamer 7](https://www.youtube.com/watch?v=nMMVq42XA1Q&t=14245s)|`29/03/2026`|
 |**Garfield: Lasagna World Tour**|PS2|[Playlist Gamer - Vol. 5](https://www.youtube.com/watch?v=_fEa1tYUHwc&t=11580s)|`14/09/2025`|
-|**Garfield Kart**|3DS|Jogos Animados do Mats|`19/12/2026`|
+|**Garfield Kart**|3DS|[Jogos Animados do Mats](https://www.youtube.com/watch?v=FiHKg7JFvTM&t=18731s)|`19/12/2026`|
 |**Geometry Dash Advance**|GBA|[A playlist dos homebrew](https://www.youtube.com/watch?v=nal82nEAce8&t=5685s)|`17/07/2026`|
 |**Getter Love!!: Chō Renai Party Game Tanjō**|N64|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=GeE9X9Mt80U&t=11018s)|`04/07/2026`|
 |**Gex 3: Deep Cover Gecko**|PS1|[Playlist Gamer 6](https://www.youtube.com/watch?v=MJ5uH4ncX18&t=4429s)|`07/12/2025`|
@@ -150,7 +150,7 @@
 |**Hysteria Project 2**|PSP|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=rFAYRt3HAYQ&t=10396s)|`29/11/2026`|
 |**Incredible Crisis**|PS1|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=mWTfVED5MMA&t=13607s)|`27/06/2026`|
 |**Iron Helix**|SCD|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=285s)|`14/11/2026`|
-|**Jackie Chan Adventures**|PS2|Jogos Animados do Mats|`20/12/2026`|
+|**Jackie Chan Adventures**|PS2|[Jogos Animados do Mats](https://www.youtube.com/watch?v=ddghO4h-kFA&t=7821s)|`20/12/2026`|
 |**Jak II**|PS2|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=PH_gn5KLAQc&t=3991s)|`07/11/2026`|
 |**Jeanne D'Arc**|PSP|[Playlist Gamer - Especial Terror](https://www.youtube.com/watch?v=yjiZJi5_QGE&t=10117s)|`09/11/2025`|
 |**Jet Pilot Rising**|SNES|[A playlist dos homebrew](https://www.youtube.com/watch?v=hhsbqLgUiys&t=6320s)|`16/07/2026`|
@@ -219,7 +219,7 @@
 |**Pen Pen**|DC|[Playlist Gamer 10](https://www.youtube.com/watch?v=KbVNzCG3nUY&t=264s)|`16/08/2026`|
 |**Penguin Land**|GB|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=296s)|`05/04/2026`|
 |**Pepsiman** (hack)|NES|[Playlist Gamer 6](https://www.youtube.com/watch?v=MJ5uH4ncX18&t=12655s)|`07/12/2025`|
-|**Phil of the Future**|GBA|Jogos Animados do Mats|`20/12/2026`|
+|**Phil of the Future**|GBA|[Jogos Animados do Mats](https://www.youtube.com/watch?v=ddghO4h-kFA&t=15951s)|`20/12/2026`|
 |**Ping-Pong Diplomacy Advance**|GBA|[A playlist dos homebrew](https://www.youtube.com/watch?v=hhsbqLgUiys&t=1849s)|`16/07/2026`|
 |**Pink Goes to Hollywood**|MD|[Playlist Gamer - Vol. 3](https://www.youtube.com/watch?v=prKi_Qt6Xh4&t=9545s)|`23/08/2025`|
 |**Pitfall: The Lost Expedition**|GBA|[Playlist Gamer - Vol. 2](https://www.youtube.com/watch?v=ac019-OWR_M&t=5768s)|`16/08/2025`|
@@ -229,7 +229,7 @@
 |**Pokémon TCG Neo** (hack)|GBC|[Playlist Gamer 6](https://www.youtube.com/watch?v=7jIib_6N4O4&t=16332s&pp=0gcJCWMAwfN6Pr3D)|`06/12/2025`|
 |**Pokémon Trading Card Game**|GBC|[Playlist Gamer 11](https://www.youtube.com/watch?v=nJf6l7JiTm0&t=6895s)|`13/12/2026`|
 |**Power Rangers: Time Force**|GBC|[Playlist Gamer - Vol. 2](https://www.youtube.com/watch?v=ac019-OWR_M&t=12146s)|`16/08/2025`|
-|**Power Rangers: Time Force**|PS1|Jogos Animados do Mats|`20/12/2026`|
+|**Power Rangers: Time Force**|PS1|[Jogos Animados do Mats](https://www.youtube.com/watch?v=ddghO4h-kFA&t=155s)|`20/12/2026`|
 |**PRAGMATA**|XSX|[As 3 primeiras horas](https://youtu.be/p9Soh8J0ExE)|`12/02/2026`|
 |**Prince of Persia: the Sands of Time**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=12934s)|`16/02/2026`|
 |**Prince of Persia: the Sands of Time**|PS2|[Playlist Gamer 8](https://www.youtube.com/watch?v=SIMGjPbG4DI)|`02/05/2026`|
@@ -250,7 +250,7 @@
 |**Shadow The Hedgehog**|PS2|[35 anos de Sonic](https://www.youtube.com/watch?v=NigNLy98R8o&t=484s)|`14/06/2026`|
 |**Shining Force III**|SAT|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=16386s)|`01/05/2026`|
 |**Shinseiki GPX Cyber Formula: Road to the Infinity**|PS2|[RACE DAY](https://www.youtube.com/watch?v=frLhT1VlORc&t=7954s)|`09/05/2026`|
-|**Shrek: Fairy Tale Freakdown**|GBC|Jogos Animados do Mats|`19/12/2026`|
+|**Shrek: Fairy Tale Freakdown**|GBC|[Jogos Animados do Mats](https://www.youtube.com/watch?v=FiHKg7JFvTM&t=10390s)|`19/12/2026`|
 |**Shrek: Swamp Kart Speedway**|GBA|[RACE DAY](https://www.youtube.com/watch?v=9cNo7aZyMkg&t=11083s)|`10/05/2026`|
 |**Shrek Treasure Hunt**|PS1|[Playlist Gamer 6](https://www.youtube.com/watch?v=MJ5uH4ncX18&t=14116s)|`07/12/2025`|
 |**Side Pocket**|SNES|[Playlist Gamer - Vol. 2](https://www.youtube.com/watch?v=ac019-OWR_M&t=540s)|`16/08/2025`|
@@ -288,8 +288,8 @@
 |**T.R.A.G.: Mission of Mercy**|PS1|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=7143s)|`01/05/2026`|
 |**T'ai Fu: Wrath of the Tiger**|PS1|[Playlist Gamer 10](https://www.youtube.com/watch?v=zH6Fp3geL3U&t=9971s)|`22/08/2026`|
 |**Tails' Skypatrol**|GG|[35 anos de Sonic](https://www.youtube.com/watch?v=crW1gq5cGYY&t=233s)|`21/06/2026`|
-|**That's So Raven**|GBA|Jogos Animados do Mats|`19/12/2026`|
-|**The Barbie Diaries: High School Mystery**|GBA|Jogos Animados do Mats|`19/12/2026`|
+|**That's So Raven**|GBA|[Jogos Animados do Mats](https://www.youtube.com/watch?v=FiHKg7JFvTM&t=7682s)|`19/12/2026`|
+|**The Barbie Diaries: High School Mystery**|GBA|[Jogos Animados do Mats](https://www.youtube.com/watch?v=FiHKg7JFvTM&t=176s)|`19/12/2026`|
 |**The Beatles: Adventure in Pepperland** (hack)|NES|[Playlist Gamer 11](https://www.youtube.com/watch?v=nJf6l7JiTm0&t=5459s)|`13/12/2026`|
 |**The Final Station**|XONE|[Mau-tubro/Mau-vembro 2026](https://youtu.be/CDEzNDt-t2s)|`03/10/2026`|
 |**The Land Before Time: Great Valley Racing Adventure**|PS1|[RACE DAY](https://www.youtube.com/watch?v=frLhT1VlORc&t=10663s)|`09/05/2026`|
@@ -297,14 +297,14 @@
 |**The Lion King**|SNES|[Playlist Gamer - Vol. 1](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=16030s)|`05/07/2025`|
 |**The Mask**|SNES|[Playlist Gamer - Vol. 1](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=20004s)|`05/07/2025`|
 |**The Polar Express**|GC|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=sWiEi0TFKNU&t=12198s)|`15/02/2026`|
-|**The Proud Family**|GBA|Jogos Animados do Mats|`20/12/2026`|
+|**The Proud Family**|GBA|[Jogos Animados do Mats](https://www.youtube.com/watch?v=ddghO4h-kFA&t=4000s)|`20/12/2026`|
 |**The Ring: Terror's Realm**|DC|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=10049s)|`14/11/2026`|
 |**The Simpsons: Hit & Run**|PS2|[Playlist Gamer - Vol. 5](https://www.youtube.com/watch?v=_fEa1tYUHwc&t=14292s)|`14/09/2025`|
 |**The Simpsons: Road Rage**|GBA|[Playlist Gamer 8](https://www.youtube.com/watch?v=kOWwkcylx9E&t=336s)|`01/05/2026`|
 |**The Simpsons Wrestling**|PS1|[Playlist Gamer 6](https://www.youtube.com/watch?v=MJ5uH4ncX18&t=10584s)|`07/12/2025`|
-|**The Suite Life of Zack & Cody: Tipton Caper**|GBA|Jogos Animados do Mats|`19/12/2026`|
+|**The Suite Life of Zack & Cody: Tipton Caper**|GBA|[Jogos Animados do Mats](https://www.youtube.com/watch?v=FiHKg7JFvTM&t=15047s)|`19/12/2026`|
 |**The X-Files: Resist or Serve**|PS2|[A playlist ATERRORIZANTE](https://www.youtube.com/watch?v=PH_gn5KLAQc&t=11780s)|`08/11/2026`|
-|**The Wild**|GBA|Jogos Animados do Mats|`19/12/2026`|
+|**The Wild**|GBA|[Jogos Animados do Mats](https://www.youtube.com/watch?v=ddghO4h-kFA&t=4000s)|`19/12/2026`|
 |**Thrillville**|PS2|[Playlist Gamer 8](https://www.youtube.com/watch?v=SIMGjPbG4DI&t=8192s)|`03/05/2026`|
 |**Tiny Toon Adventures: Wacky Sports Challenge**|SNES|[Playlist Gamer - Vol. 4](https://www.youtube.com/watch?v=559Lf7RUTzM&t=4422s)|`06/09/2025`|
 |**Tomato Adventure**|GBA|[Playlist Gamer - Vol. 3](https://www.youtube.com/watch?v=prKi_Qt6Xh4&t=18073s)|`23/08/2025`|
@@ -315,7 +315,7 @@
 |**True Pinball**|PS1|[Playlist Gamer 11](https://www.youtube.com/watch?v=nJf6l7JiTm0&t=17633s)|`13/12/2026`|
 |**Turok: Evolution**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=JSlDiFvpUn4&t=5552s)|`16/02/2026`|
 |**Twisted Metal III**|PS1|[Playlist Gamer - Vol. 2](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=20004s)|`16/08/2025`|
-|**Ultraman**|ARC|Jogos Animados do Mats|`20/12/2026`|
+|**Ultraman**|ARC|[Jogos Animados do Mats](https://www.youtube.com/watch?v=ddghO4h-kFA&t=11755s)|`20/12/2026`|
 |**Umihara Kawase**|SFC|[Playlist Gamer - Vol. 1](https://www.youtube.com/watch?v=IUpP8i9Vsl4&t=9960s)|`05/07/2025`|
 |**Urban Yeti!**|GBA|[25 anos do GBA e do GameCube](https://www.youtube.com/watch?v=SXz1GrZ8FRQ&t=5086s)|`18/02/2026`|
 |**V-Rally 3**|GBA|[Playlist Gamer 11](https://www.youtube.com/watch?v=nJf6l7JiTm0&t=2364s)|`13/12/2026`|
@@ -331,7 +331,7 @@
 |**Woody Woodpecker**|GBC|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=2838s)|`05/04/2026`|
 |**Woody Woodpecker Racing**|PS1|[Playlist Gamer - Vol. 3](https://www.youtube.com/watch?v=prKi_Qt6Xh4&t=13335s)|`23/08/2025`|
 |**Wu-Tang: Shaolin Style**|PS1|[Playlist Gamer 7](https://www.youtube.com/watch?v=p1nB8B6IxcY&t=15378s)|`05/04/2026`|
-|**Xena: Warrior Princess**|PS1|Jogos Animados do Mats|`19/12/2026`|
+|**Xena: Warrior Princess**|PS1|[Jogos Animados do Mats](https://www.youtube.com/watch?v=FiHKg7JFvTM&t=3956s)|`19/12/2026`|
 |**XIII** (2003)|PS2|[Playlist Gamer 9 (Edição de Aniversário)](https://www.youtube.com/watch?v=GeE9X9Mt80U&t=475s)|`04/07/2026`|
 |**Yakuza Restored** (hack)|PS2|[As 3 primeiras horas](https://youtu.be/ZZT2NEENxQ0)|`06/12/2025`|
 |**Yakuza Kiwami 2**|XSX|[As 3 primeiras horas](https://youtu.be/gLC6C80TZks)|`10/12/2025`|
