@@ -3,7 +3,7 @@
 
 # Jogos Animados do Mats
 
-Bem-vindos à 18ª edição da Playlist Gamer, também conhecido como "Jogos Animados do Mats". Esta edição foi diferente, pois no um seguidor do canal e streamer, chamado Mats, tinha mandado 11 jogos baseados em filmes e séries (um deles foi jogado numa edição anterior, logo os 10 restantes ficaram para esta edição). Logo, decidi fazer uma edição em homenagem a ele. E ainda acrescentei 3 jogos à lista (nas ordens 7, 11 e 12).
+Bem-vindos à 18ª edição da Playlist Gamer, também conhecido como "Jogos Animados do Mats". Esta edição foi diferente, pois no um seguidor do canal e streamer, chamado Mats, tinha mandado 11 jogos baseados em filmes e séries (um deles foi jogado numa [edição anterior](https://www.youtube.com/watch?v=49yR4_3XKzQ&t=15190s), logo os 10 restantes ficaram para esta edição). Logo, decidi fazer uma edição em homenagem a ele. E ainda acrescentei 3 jogos à lista (nas ordens 7, 11 e 12).
 
 Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar em live especial, me siga na ["Twitch"](https://twitch.tv/mautavaress)!
 
