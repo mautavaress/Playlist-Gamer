@@ -34,7 +34,7 @@ Se quiserem ver mais conteúdo como este ou se quiser pedir jogos para eu jogar 
 
 ## Agradecimentos especiais
 
-Agradeço a Mats ([Twitch](https://twitch.tv/matsmz) / [YouTube](https://www.youtube.com/@matsmz)) por recomendar os jogos acima. Agradeço também aos seguintes streamers que fizeram "raid" no canal ao logo da edição:
+Agradeço a Mats ([Twitch](https://twitch.tv/matsmz) / [YouTube](https://www.youtube.com/@matsmz)) por recomendar os jogos acima. Agradeço também aos seguintes streamers que fizeram "raid" no canal ao longo da edição:
 
 - [Vini](https://thitch.tv/vinivelozosvinivelozos)
 - [Marroquino](https://twitch.tv/marroquino_1999)
